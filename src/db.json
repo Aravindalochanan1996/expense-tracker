@@ -1,0 +1,91 @@
+{
+  "expenses": [
+    {
+      "id": "1",
+      "title": "Groceries",
+      "category": "Food",
+      "amount": 150,
+      "date": "2023-10-01",
+      "description": "Weekly grocery shopping"
+    },
+    {
+      "id": "7",
+      "title": "Electricity Bill",
+      "category": "Utilities",
+      "amount": 75,
+      "date": "2023-10-05",
+      "description": "Monthly electricity bill payment"
+    },
+    {
+      "id": "8",
+      "title": "Gym Membership",
+      "category": "Health",
+      "amount": 50,
+      "date": "2023-10-10",
+      "description": "Monthly gym membership fee"
+    },
+    {
+      "id": "9",
+      "title": "Internet Bill",
+      "category": "Utilities",
+      "amount": 60,
+      "date": "2023-10-15",
+      "description": "Monthly internet service charge"
+    },
+    {
+      "id": "10",
+      "title": "Dining Out",
+      "category": "Food",
+      "amount": 80,
+      "date": "2023-10-20",
+      "description": "Dinner at a restaurant with friends"
+    },
+    {
+      "id": "11",
+      "title": "Groceries",
+      "category": "Food",
+      "amount": 150,
+      "date": "2023-10-01",
+      "description": "Weekly grocery shopping"
+    },
+    {
+      "id": "12",
+      "title": "Electricity Bill",
+      "category": "Utilities",
+      "amount": 75,
+      "date": "2023-10-05",
+      "description": "Monthly electricity bill payment"
+    },
+    {
+      "id": "13",
+      "title": "Gym Membership",
+      "category": "Health",
+      "amount": 50,
+      "date": "2023-10-10",
+      "description": "Monthly gym membership fee"
+    },
+    {
+      "id": "14",
+      "title": "Internet Bill",
+      "category": "Utilities",
+      "amount": 60,
+      "date": "2023-10-15",
+      "description": "Monthly internet service charge"
+    },
+    {
+      "id": "15",
+      "title": "Dining Out",
+      "category": "Food",
+      "amount": 80,
+      "date": "2023-10-20",
+      "description": "Dinner at a restaurant with friends"
+    },
+    {
+      "id": "0",
+      "title": "Tets",
+      "category": "Transport",
+      "amount": "100",
+      "date": "2025-08-18T18:30:00.000Z"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+.card-actions {
+    display: flex;
+    justify-content: flex-end;
+    padding: 16px;
+}
+
+.mat-paginator {
+    width: 100%;
+}
+
+.edit-btn {
+    background-color: lightseagreen;
+    color:#fff
+}
+
+.delete-btn {
+    background-color: lightcoral;
+    color:#fff
+}
+
+.mat-mdc-header-row {
+    background-color: #3f51b5;
+    font-weight: bold;
+    color:#fff
+}
+
+.card-title {
+    padding-bottom: 16px;
+}
